@@ -2,73 +2,100 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vuca Zhang — Wedding &amp; Event Photography · Dalian</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vuca Zhang — Wedding &amp; Event Photographer · 乌卡摄影工作室</title>
+<meta name="description" content="Vuca Zhang, Dalian. Five Fearless Awards, WPJA Artistic Guild. Documentary wedding photography and remote post-production.">
 <style>
-  :root{--bg:#0a0a0b;--panel:#101012;--fg:#eae7e1;--dim:#918d86;--line:#232327;--gold:#c8a154}
-  *{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --ink:#0b0b0c; --ink-2:#131315; --paper:#f2efe9; --paper-2:#e9e5dd;
+    --on-ink:#e9e6e0; --on-paper:#1a1815;
+    --muted-ink:#8b8780; --muted-paper:#6b675f;
+    --rule-ink:rgba(255,255,255,.13); --rule-paper:rgba(0,0,0,.13);
+    --gold:#b08d4f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
-  nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 32px;background:linear-gradient(180deg,rgba(10,10,11,.92),rgba(10,10,11,0));backdrop-filter:blur(8px)}
-  nav .brand{font-family:Georgia,"Songti SC",serif;font-size:17px;letter-spacing:.16em;text-transform:uppercase}
-  nav ul{display:flex;gap:26px;list-style:none}
-  nav a{color:var(--dim);text-decoration:none;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;transition:color .25s}
-  nav a:hover{color:var(--fg)}
-  .hero{position:relative;height:100svh;min-height:620px;display:flex;align-items:flex-end;overflow:hidden}
-  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.72) saturate(.95)}
-  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,11,.55) 0%,rgba(10,10,11,.15) 40%,rgba(10,10,11,.92) 100%)}
-  .hero-inner{position:relative;z-index:2;padding:0 40px 72px;max-width:1180px;margin:0 auto;width:100%}
-  .kicker{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
-  h1{font-family:Georgia,"Songti SC",serif;font-weight:400;font-size:clamp(44px,7.4vw,86px);line-height:1.02;letter-spacing:-.02em}
-  .sub{margin-top:20px;color:#c9c5be;font-size:clamp(14px,1.5vw,17px);max-width:560px}
-  section{padding:104px 40px;border-top:1px solid var(--line)}
-  .wrap{max-width:1180px;margin:0 auto}
-  .label{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
-  h2{font-family:Georgia,"Songti SC",serif;font-weight:400;font-size:clamp(26px,3.2vw,38px);margin-bottom:14px}
-  .intro{color:var(--dim);max-width:620px;margin-bottom:48px;font-size:15.5px}
-  .awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
-  .award{background:var(--panel);padding:26px 24px}
-  .award .n{font-family:Georgia,serif;font-size:26px;color:var(--gold);line-height:1}
-  .award .t{margin-top:10px;font-size:13px;color:var(--dim);letter-spacing:.03em}
-  .cat{margin-bottom:56px}
-  .cat-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:18px;border-bottom:1px solid var(--line);padding-bottom:12px}
-  .cat-head h3{font-size:15px;letter-spacing:.1em;text-transform:uppercase;font-weight:500}
-  .cat-head span{font-size:12px;color:var(--dim)}
-  .row{display:grid;gap:10px}
-  .row.c2{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
-  .row.c3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-  figure{overflow:hidden;background:#151517;position:relative;margin:0}
-  figure img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
-  figure:hover img{transform:scale(1.04)}
-  .about{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
-  .about p{color:var(--dim);margin-bottom:18px;font-size:15.5px}
-  .about p strong{color:var(--fg);font-weight:500}
-  .facts{border-left:1px solid var(--line);padding-left:28px}
-  .fact{margin-bottom:22px}
-  .fact .k{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-  .fact .v{margin-top:5px;font-size:14.5px;color:var(--fg)}
-  .svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
-  .svc>div{background:var(--panel);padding:32px 26px}
-  .svc h3{font-size:15px;margin-bottom:10px;letter-spacing:.04em}
-  .svc p{color:var(--dim);font-size:14px}
-  .svc .p{margin-top:16px;color:var(--gold);font-size:12.5px;letter-spacing:.06em}
-  .contact{text-align:center;padding:120px 40px}
-  .contact .big{font-family:Georgia,"Songti SC",serif;font-size:clamp(26px,3.6vw,42px);line-height:1.25;margin:18px 0 30px}
-  .contact a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(200,161,84,.4);padding-bottom:2px}
-  .fine{margin:44px auto 0;color:#5d5a55;font-size:12px;max-width:640px}
-  footer{border-top:1px solid var(--line);padding:30px 40px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:#5d5a55;font-size:12px}
-  @media(max-width:760px){
-    nav{padding:14px 20px}nav ul{gap:16px}nav a{font-size:11px}
-    section{padding:72px 20px}.hero-inner{padding:0 20px 56px}
-    .about{grid-template-columns:1fr;gap:32px}
-    .facts{border-left:none;padding-left:0;border-top:1px solid var(--line);padding-top:24px}
+  body{background:var(--ink);color:var(--on-ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif;
+    line-height:1.62;-webkit-font-smoothing:antialiased;font-size:16px}
+  .serif{font-family:"Iowan Old Style",Baskerville,Palatino,"Songti SC",Georgia,serif;font-weight:400}
+  .wrap{max-width:1320px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
+  .label{font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
+  .num{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:12px;letter-spacing:.2em;color:var(--muted-ink)}
+
+  nav{position:fixed;inset:0 0 auto;z-index:60;display:flex;align-items:center;justify-content:space-between;
+       padding:20px clamp(20px,4vw,56px);mix-blend-mode:difference}
+  nav .b{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:15px;letter-spacing:.34em;text-transform:uppercase;color:#fff}
+  nav .b small{display:block;font-family:-apple-system,"PingFang SC",sans-serif;font-size:10px;letter-spacing:.34em;color:#fff;opacity:.7;margin-top:4px}
+  nav ul{display:flex;gap:clamp(16px,2.4vw,34px);list-style:none}
+  nav a{color:#fff;text-decoration:none;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;opacity:.85;transition:opacity .3s}
+  nav a:hover{opacity:1}
+
+  .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.68) grayscale(.18)}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.62) 0%,rgba(11,11,12,.05) 42%,rgba(11,11,12,.96) 100%)}
+  .hero .in{position:relative;z-index:2;padding-bottom:clamp(48px,7vw,96px)}
+  .hero h1{font-size:clamp(56px,10.5vw,148px);line-height:.92;letter-spacing:-.03em;margin:.12em 0 .28em}
+  .hero .sub{max-width:600px;color:#cfcac2;font-size:clamp(14px,1.5vw,17px)}
+  .hero .meta{margin-top:30px;display:flex;gap:28px;flex-wrap:wrap;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted-ink)}
+  .hero .meta b{color:var(--gold);font-weight:500}
+
+  section{padding:clamp(72px,10vw,140px) 0}
+  .sec-head{display:flex;align-items:baseline;gap:20px;border-bottom:1px solid var(--rule-ink);padding-bottom:16px;margin-bottom:clamp(36px,5vw,64px)}
+  .sec-head h2{font-size:clamp(24px,3.2vw,40px);letter-spacing:-.01em}
+  .sec-head .num{margin-left:auto}
+  .paper .sec-head{border-color:var(--rule-paper)}
+  .paper .num{color:var(--muted-paper)}
+
+  .awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));border-top:1px solid var(--rule-ink);border-left:1px solid var(--rule-ink)}
+  .awards div{border-right:1px solid var(--rule-ink);border-bottom:1px solid var(--rule-ink);padding:28px 24px}
+  .awards .n{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:clamp(28px,3.6vw,44px);line-height:1;color:var(--on-ink)}
+  .awards .t{margin-top:12px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-ink);line-height:1.7}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(14px,2vw,30px)}
+  figure{position:relative;overflow:hidden;background:#17171a;margin:0}
+  figure img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .9s cubic-bezier(.16,.84,.24,1),opacity .6s}
+  figure:hover img{transform:scale(1.035)}
+  figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;
+    color:#e8e4dd;background:linear-gradient(0deg,rgba(0,0,0,.72),transparent);opacity:0;transform:translateY(6px);transition:.4s}
+  figure:hover figcaption{opacity:1;transform:none}
+
+  .paper{background:var(--paper);color:var(--on-paper)}
+  .paper .muted{color:var(--muted-paper)}
+  .about{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(32px,6vw,88px);align-items:start}
+  .about p{margin-bottom:20px;font-size:clamp(15px,1.5vw,17px);line-height:1.78;color:#2a2723}
+  .about p strong{font-weight:600}
+  .facts{border-top:1px solid var(--rule-paper)}
+  .fact{display:flex;gap:18px;padding:14px 0;border-bottom:1px solid var(--rule-paper);font-size:13px}
+  .fact .k{flex:0 0 104px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-paper);padding-top:3px}
+  .fact .v{flex:1;color:#22201d}
+
+  .svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));border-top:1px solid var(--rule-paper);border-left:1px solid var(--rule-paper)}
+  .svc article{border-right:1px solid var(--rule-paper);border-bottom:1px solid var(--rule-paper);padding:clamp(22px,3vw,34px)}
+  .svc h3{font-size:15px;margin-bottom:10px;letter-spacing:.01em}
+  .svc p{font-size:13.5px;line-height:1.7;color:#4a4640}
+  .svc .p{margin-top:16px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+
+  .contact{text-align:center}
+  .contact .big{font-size:clamp(30px,5vw,64px);line-height:1.08;letter-spacing:-.02em;margin:22px 0 34px}
+  .contact a.mail{color:var(--on-ink);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:3px;font-size:clamp(15px,1.8vw,20px);letter-spacing:.04em}
+  .contact .fine{margin:44px auto 0;max-width:600px;font-size:11.5px;line-height:1.9;color:var(--muted-ink)}
+  .contact .fine a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(176,141,79,.4)}
+
+  footer{border-top:1px solid var(--rule-ink);padding:34px 0 60px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;
+    font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-ink)}
+
+  @media(max-width:820px){
+    nav ul{display:none}
+    .about{grid-template-columns:1fr}
+    .hero .meta{gap:16px;font-size:10px}
   }
 </style>
 </head>
 <body>
 
 <nav>
-  <div class="brand">Vuca Zhang · 乌卡摄影</div>
+  <div class="b">Vuca Zhang<small>乌卡摄影工作室</small></div>
   <ul>
     <li><a href="#work">Work</a></li>
     <li><a href="#about">About</a></li>
@@ -78,113 +105,110 @@
 </nav>
 
 <header class="hero">
-  <img src="img/fearless/f1.jpg" alt="Fearless Award 2023 — Vuca Zhang">
-  <div class="hero-inner">
-    <div class="kicker">Dalian, China · Documentary Wedding Photography</div>
-    <h1>Vuca&nbsp;Zhang</h1>
-    <p class="sub">Fearless Photographers award winner — ranked #154 worldwide in 2022, #180 in 2023. Weddings, events and remote post-production.</p>
+  <img src="img/fearless/f1.jpg" alt="Fearless Award 2023 — wedding photograph by Vuca Zhang">
+  <div class="wrap in">
+    <div class="label">Dalian, China — Wedding &amp; Event Photography</div>
+    <h1 class="serif">Vuca<br>Zhang</h1>
+    <p class="sub">Five Fearless Awards. Ranked #154 worldwide in 2022 and #180 in 2023. Documentary weddings, events — and remote post-production for photographers and studios.</p>
+    <div class="meta">
+      <span><b>5</b> Fearless Awards</span>
+      <span><b>#154</b> World ranking 2022</span>
+      <span><b>AG WPJA</b> 2021</span>
+      <span>GMT+8 · Available worldwide</span>
+    </div>
   </div>
 </header>
 
 <section id="awards">
   <div class="wrap">
-    <div class="label">Recognition</div>
-    <h2>Awarded internationally</h2>
-    <p class="intro">Fearless Photographers and the Wedding Photojournalist Association are juried bodies — entries are judged by working photojournalists and picture editors, not by public vote. <a href="https://www.fearlessphotographers.com/photographer/8529/vuca-zhang?awards" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(200,161,84,.4)">Verified Fearless profile →</a></p>
+    <div class="sec-head"><h2 class="serif">Recognition</h2><span class="num">01</span></div>
     <div class="awards">
-      <div class="award"><div class="n">#154</div><div class="t">Fearless Photographers<br>World ranking 2022</div></div>
-      <div class="award"><div class="n">#180</div><div class="t">Fearless Photographers<br>World ranking 2023</div></div>
-      <div class="award"><div class="n">5</div><div class="t">Fearless Awards<br>2021 · 2022 · 2023</div></div>
-      <div class="award"><div class="n">AG&nbsp;WPJA</div><div class="t">Artistic Guild Award<br>2021</div></div>
-      <div class="award"><div class="n">Diamond</div><div class="t">WPJA Diamond Award<br>Engagement portraits</div></div>
+      <div><div class="n">5</div><div class="t">Fearless Awards<br>2021 · 2022 · 2023</div></div>
+      <div><div class="n">#154</div><div class="t">Fearless world ranking<br>2022</div></div>
+      <div><div class="n">#180</div><div class="t">Fearless world ranking<br>2023</div></div>
+      <div><div class="n">AG&nbsp;WPJA</div><div class="t">Artistic Guild<br>2021</div></div>
+      <div><div class="n">Diamond</div><div class="t">WPJA Diamond Award<br>Engagement portraits</div></div>
     </div>
   </div>
 </section>
 
 <section id="work">
   <div class="wrap">
-    <div class="label">Selected work</div>
-    <h2>The frame that carries the story</h2>
-    <p class="intro">Documentary first. No staged moments, no invented light.</p>
-
-    <div class="cat">
-      <div class="cat-head"><h3>Documentary</h3><span>5 Fearless Awards · 2021–2023</span></div>
-      <div class="row c2">
-        <figure><img src="img/fearless/f1.jpg" alt="Fearless Award — Collection 77, 2023"></figure>
-        <figure><img src="img/fearless/f2.jpg" alt="Fearless Award — Collection 74, 2023"></figure>
-        <figure><img src="img/fearless/f3.jpg" alt="Fearless Award — Collection 68, 2022"></figure>
-        <figure><img src="img/fearless/f4.jpg" alt="Fearless Award — Collection 64, 2022"></figure>
-      </div>
-    </div>
-
-    <div class="cat">
-      <div class="cat-head"><h3>Artistic</h3><span>AG WPJA 2021</span></div>
-      <div class="row c2">
-        <figure><img src="img/fearless/f5.jpg" alt="Fearless Award — Collection 60 Moments, 2021"></figure>
-        <figure><img src="img/award_05.jpg" alt="AG WPJA 2021"></figure>
-      </div>
-    </div>
-
-    <div class="cat">
-      <div class="cat-head"><h3>Engagement</h3><span>WPJA Diamond Award</span></div>
-      <div class="row c3">
-        <figure><img src="img/award_07.jpg" alt=""></figure>
-        <figure><img src="img/award_08.jpg" alt=""></figure>
-        <figure><img src="img/award_09.jpg" alt=""></figure>
-        <figure><img src="img/award_10.jpg" alt=""></figure>
-        <figure><img src="img/award_11.jpg" alt=""></figure>
-        <figure><img src="img/award_12.jpg" alt=""></figure>
-      </div>
+    <div class="sec-head"><h2 class="serif">Selected work</h2><span class="num">02 — uncropped</span></div>
+    <div class="grid">
+      <figure style="aspect-ratio:1200/800"><img src="img/fearless/f1.jpg" alt="Fearless Award · Collection 77 · 2023" loading="lazy"><figcaption>Fearless Award · Collection 77 · 2023</figcaption></figure>
+      <figure style="aspect-ratio:1200/800"><img src="img/fearless/f2.jpg" alt="Fearless Award · Collection 74 · 2023" loading="lazy"><figcaption>Fearless Award · Collection 74 · 2023</figcaption></figure>
+      <figure style="aspect-ratio:1200/800"><img src="img/fearless/f3.jpg" alt="Fearless Award · Collection 68 · 2022" loading="lazy"><figcaption>Fearless Award · Collection 68 · 2022</figcaption></figure>
+      <figure style="aspect-ratio:1200/800"><img src="img/fearless/f4.jpg" alt="Fearless Award · Collection 64 · 2022" loading="lazy"><figcaption>Fearless Award · Collection 64 · 2022</figcaption></figure>
+      <figure style="aspect-ratio:1200/800"><img src="img/fearless/f5.jpg" alt="Fearless Award · Collection 60 Moments · 2021" loading="lazy"><figcaption>Fearless Award · Collection 60 Moments · 2021</figcaption></figure>
+      <figure style="aspect-ratio:1600/1067"><img src="img/award_01.jpg" alt="WPJA Documentary" loading="lazy"><figcaption>WPJA Documentary</figcaption></figure>
+      <figure style="aspect-ratio:1600/1067"><img src="img/award_02.jpg" alt="WPJA Documentary" loading="lazy"><figcaption>WPJA Documentary</figcaption></figure>
+      <figure style="aspect-ratio:1600/1067"><img src="img/award_03.jpg" alt="WPJA Documentary" loading="lazy"><figcaption>WPJA Documentary</figcaption></figure>
+      <figure style="aspect-ratio:1600/1067"><img src="img/award_04.jpg" alt="WPJA Documentary" loading="lazy"><figcaption>WPJA Documentary</figcaption></figure>
+      <figure style="aspect-ratio:1600/1067"><img src="img/award_05.jpg" alt="WPJA Documentary" loading="lazy"><figcaption>WPJA Documentary</figcaption></figure>
+      <figure style="aspect-ratio:1600/1065"><img src="img/award_06.jpg" alt="WPJA Documentary" loading="lazy"><figcaption>WPJA Documentary</figcaption></figure>
+      <figure style="aspect-ratio:1600/1067"><img src="img/award_07.jpg" alt="WPJA Documentary" loading="lazy"><figcaption>WPJA Documentary</figcaption></figure>
+      <figure style="aspect-ratio:1600/1067"><img src="img/award_08.jpg" alt="WPJA Documentary" loading="lazy"><figcaption>WPJA Documentary</figcaption></figure>
+      <figure style="aspect-ratio:1600/1067"><img src="img/award_09.jpg" alt="WPJA Documentary" loading="lazy"><figcaption>WPJA Documentary</figcaption></figure>
+      <figure style="aspect-ratio:1600/1067"><img src="img/award_10.jpg" alt="WPJA Documentary" loading="lazy"><figcaption>WPJA Documentary</figcaption></figure>
+      <figure style="aspect-ratio:1600/1067"><img src="img/award_11.jpg" alt="WPJA Documentary" loading="lazy"><figcaption>WPJA Documentary</figcaption></figure>
+      <figure style="aspect-ratio:1600/1067"><img src="img/award_12.jpg" alt="AG WPJA 2021" loading="lazy"><figcaption>AG WPJA 2021</figcaption></figure>
     </div>
   </div>
 </section>
 
-<section id="about">
+<section id="about" class="paper">
   <div class="wrap">
+    <div class="sec-head"><h2 class="serif">About</h2><span class="num">03</span></div>
     <div class="about">
       <div>
-        <div class="label">About</div>
-        <h2>Photographer, Dalian</h2>
-        <p>I photograph weddings the way they actually happen — <strong>crowded, badly lit, and unrepeatable</strong>. The work that earned Fearless and WPJA awards was never set up; it was found and waited for.</p>
-        <p>Before weddings became the centre of my work, I spent years shooting <strong>sports events, competitions and commercial product photography</strong>. In 2019 I did product photography outsourcing for a French imaging platform — that is where I learned to work to someone else's brief and deadline.</p>
-        <p>Today I shoot, retouch and grade everything myself. That is also what I now offer remotely: <strong>wedding and event post-production</strong> for photographers and studios who need the story kept intact.</p>
-        <p style="color:#6f6b65;font-size:13.5px">Studio history: previously <em>记忆时光摄影工作室</em>, now <em>乌卡摄影工作室</em> (Vuca Photography), Dalian.</p>
+        <p>I photograph weddings the way they actually happen — <strong>crowded, badly lit, and unrepeatable</strong>. None of the frames that won Fearless or WPJA awards were set up. They were found, and waited for.</p>
+        <p>Before that, years of <strong>sports events, competitions and commercial product work</strong>. In 2019 I took product photography outsourcing for a French imaging platform, which is where I learned to work to someone else's brief and to someone else's deadline.</p>
+        <p>Since then I have spent three years as a <strong>project manager on industrial automation</strong> — surveillance systems and server rooms, contracts, schedules, clients. I came back to photography with something most freelancers don't have: I know how to deliver on a date I promised.</p>
+        <p>What I offer now is the part that does not need me to be in the room — <strong>post-production</strong>. Culling, retouching, colour, and AI-assisted imaging, done to your standard, on your schedule.</p>
       </div>
       <div class="facts">
+        <div class="fact"><div class="k">Studio</div><div class="v">乌卡摄影工作室 · Vuca Photography<br><span class="muted">formerly 记忆时光摄影工作室</span></div></div>
         <div class="fact"><div class="k">Based</div><div class="v">Dalian, Liaoning, China</div></div>
-        <div class="fact"><div class="k">Specialties</div><div class="v">Documentary weddings · Events · Sport · Commercial product</div></div>
-        <div class="fact"><div class="k">Awards</div><div class="v">Fearless Photographers 2022 &amp; 2023 · AG WPJA 2021 · WPJA Diamond</div></div>
-        <div class="fact"><div class="k">Remote services</div><div class="v">Culling · Retouching · Colour grading · Batch event work</div></div>
+        <div class="fact"><div class="k">Field</div><div class="v">Documentary weddings · Events · Sport · Portrait &amp; travel</div></div>
+        <div class="fact"><div class="k">Awards</div><div class="v">Fearless 2021–2023 · AG WPJA 2021 · WPJA Diamond</div></div>
+        <div class="fact"><div class="k">Remote</div><div class="v">Culling · Retouching · Grading · Batch event work</div></div>
         <div class="fact"><div class="k">Contact</div><div class="v">20068850@qq.com</div></div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="services">
+<section id="services" class="paper">
   <div class="wrap">
-    <div class="label">Remote post-production</div>
-    <h2>For photographers and studios</h2>
-    <p class="intro">I work to your brief. Paid test batch first — you judge the result before committing to volume.</p>
+    <div class="sec-head"><h2 class="serif">Remote work</h2><span class="num">04</span></div>
     <div class="svc">
-      <div><h3>Culling &amp; selection</h3><p>Thousands of frames in, a ranked shortlist out — sequenced, duplicates removed, keepers flagged for album or client review.</p><div class="p">Priced per 1,000 frames</div></div>
-      <div><h3>Wedding retouching</h3><p>Exposure, colour, skin and cleanup — documentary discipline: no plastic skin, no colour shifts, no invented detail.</p><div class="p">Priced per image · batch discount</div></div>
-      <div><h3>Event &amp; sport batches</h3><p>Mixed-light white balance, batch crop and straighten, highlight recovery — built for speed on volume work.</p><div class="p">Priced per batch</div></div>
-      <div><h3>AI-assisted commercial</h3><p>Product and lifestyle imagery generated around your existing photos — shape, colour and packaging preserved.</p><div class="p">Priced per image</div></div>
+      <article><h3>Culling &amp; selection</h3><p>Thousands of frames in, a ranked shortlist out — sequenced, duplicates gone, keepers flagged for album or client review.</p><div class="p">Per 1,000 frames</div></article>
+      <article><h3>Wedding retouching</h3><p>Exposure, colour, skin, cleanup. Documentary discipline: no plastic skin, no shifted colour, no invented detail.</p><div class="p">Per image · batch rate</div></article>
+      <article><h3>Event &amp; sport batches</h3><p>Mixed-light white balance, batch crop and straighten, highlight recovery — built for volume and deadlines.</p><div class="p">Per batch</div></article>
+      <article><h3>AI-assisted imaging</h3><p>Commercial and portrait imagery generated around your existing photographs — shape, colour and product fidelity preserved.</p><div class="p">Per image</div></article>
     </div>
   </div>
 </section>
 
 <section id="contact" class="contact">
-  <div class="label">Enquiries</div>
-  <div class="big">Send a small batch.<br>See the result before you commit.</div>
-  <p><a href="mailto:20068850@qq.com">20068850@qq.com</a></p>
-  <p class="fine">Awards are historical records published by Fearless Photographers and the Wedding Photojournalist Association. All images shown are the photographer's own award-winning work. Available for remote work worldwide · GMT+8.</p>
+  <div class="wrap">
+    <div class="label">Enquiries</div>
+    <div class="big serif">Send a small batch.<br>Judge the result.</div>
+    <a class="mail" href="mailto:20068850@qq.com">20068850@qq.com</a>
+    <p class="fine">
+      Paid test batch before any volume commitment · GMT+8, replies within 24h<br>
+      Awards are historical records published by <a href="https://www.fearlessphotographers.com/photographer/8529/vuca-zhang?awards" target="_blank" rel="noopener">Fearless Photographers</a>
+      and the Wedding Photojournalist Association. All images are the photographer's own awarded work.
+    </p>
+  </div>
 </section>
 
 <footer>
-  <div>© Vuca Zhang · Dalian, China</div>
-  <div>Documentary wedding photography &amp; remote post-production</div>
+  <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;width:100%">
+    <span>© 乌卡摄影工作室 · Vuca Photography · Dalian</span>
+    <span>Documentary wedding photography · Remote post-production</span>
+  </div>
 </footer>
 
 </body>
