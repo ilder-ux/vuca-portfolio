@@ -3,127 +3,188 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vuca Zhang — Award-Winning Wedding Photographer, Dalian</title>
+<title>Vuca Zhang — Wedding &amp; Event Photography · Dalian</title>
 <style>
-  :root{
-    --bg:#0b0b0c; --fg:#e8e6e1; --dim:#8a8781; --line:#232326; --accent:#c9a24a;
-  }
+  :root{--bg:#0a0a0b;--panel:#101012;--fg:#eae7e1;--dim:#918d86;--line:#232327;--gold:#c8a154}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{
-    background:var(--bg); color:var(--fg);
-    font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC",sans-serif;
-    line-height:1.6; -webkit-font-smoothing:antialiased;
+  body{background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+  nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 32px;background:linear-gradient(180deg,rgba(10,10,11,.92),rgba(10,10,11,0));backdrop-filter:blur(8px)}
+  nav .brand{font-family:Georgia,"Songti SC",serif;font-size:17px;letter-spacing:.16em;text-transform:uppercase}
+  nav ul{display:flex;gap:26px;list-style:none}
+  nav a{color:var(--dim);text-decoration:none;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;transition:color .25s}
+  nav a:hover{color:var(--fg)}
+  .hero{position:relative;height:100svh;min-height:620px;display:flex;align-items:flex-end;overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.72) saturate(.95)}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,11,.55) 0%,rgba(10,10,11,.15) 40%,rgba(10,10,11,.92) 100%)}
+  .hero-inner{position:relative;z-index:2;padding:0 40px 72px;max-width:1180px;margin:0 auto;width:100%}
+  .kicker{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+  h1{font-family:Georgia,"Songti SC",serif;font-weight:400;font-size:clamp(44px,7.4vw,86px);line-height:1.02;letter-spacing:-.02em}
+  .sub{margin-top:20px;color:#c9c5be;font-size:clamp(14px,1.5vw,17px);max-width:560px}
+  section{padding:104px 40px;border-top:1px solid var(--line)}
+  .wrap{max-width:1180px;margin:0 auto}
+  .label{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+  h2{font-family:Georgia,"Songti SC",serif;font-weight:400;font-size:clamp(26px,3.2vw,38px);margin-bottom:14px}
+  .intro{color:var(--dim);max-width:620px;margin-bottom:48px;font-size:15.5px}
+  .awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+  .award{background:var(--panel);padding:26px 24px}
+  .award .n{font-family:Georgia,serif;font-size:26px;color:var(--gold);line-height:1}
+  .award .t{margin-top:10px;font-size:13px;color:var(--dim);letter-spacing:.03em}
+  .cat{margin-bottom:56px}
+  .cat-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:18px;border-bottom:1px solid var(--line);padding-bottom:12px}
+  .cat-head h3{font-size:15px;letter-spacing:.1em;text-transform:uppercase;font-weight:500}
+  .cat-head span{font-size:12px;color:var(--dim)}
+  .row{display:grid;gap:10px}
+  .row.c2{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+  .row.c3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  figure{overflow:hidden;background:#151517;position:relative;margin:0}
+  figure img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+  figure:hover img{transform:scale(1.04)}
+  .about{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+  .about p{color:var(--dim);margin-bottom:18px;font-size:15.5px}
+  .about p strong{color:var(--fg);font-weight:500}
+  .facts{border-left:1px solid var(--line);padding-left:28px}
+  .fact{margin-bottom:22px}
+  .fact .k{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+  .fact .v{margin-top:5px;font-size:14.5px;color:var(--fg)}
+  .svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+  .svc>div{background:var(--panel);padding:32px 26px}
+  .svc h3{font-size:15px;margin-bottom:10px;letter-spacing:.04em}
+  .svc p{color:var(--dim);font-size:14px}
+  .svc .p{margin-top:16px;color:var(--gold);font-size:12.5px;letter-spacing:.06em}
+  .contact{text-align:center;padding:120px 40px}
+  .contact .big{font-family:Georgia,"Songti SC",serif;font-size:clamp(26px,3.6vw,42px);line-height:1.25;margin:18px 0 30px}
+  .contact a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(200,161,84,.4);padding-bottom:2px}
+  .fine{margin:44px auto 0;color:#5d5a55;font-size:12px;max-width:640px}
+  footer{border-top:1px solid var(--line);padding:30px 40px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:#5d5a55;font-size:12px}
+  @media(max-width:760px){
+    nav{padding:14px 20px}nav ul{gap:16px}nav a{font-size:11px}
+    section{padding:72px 20px}.hero-inner{padding:0 20px 56px}
+    .about{grid-template-columns:1fr;gap:32px}
+    .facts{border-left:none;padding-left:0;border-top:1px solid var(--line);padding-top:24px}
   }
-  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-
-  /* header */
-  header{padding:80px 0 56px;border-bottom:1px solid var(--line)}
-  .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:20px}
-  h1{font-family:Georgia,"Songti SC",serif;font-size:clamp(40px,6vw,72px);font-weight:400;letter-spacing:-.02em;line-height:1.05}
-  .tagline{margin-top:18px;font-size:clamp(15px,1.6vw,19px);color:var(--dim);max-width:640px}
-
-  /* awards */
-  .awards{margin-top:36px;display:flex;flex-wrap:wrap;gap:14px}
-  .badge{
-    border:1px solid var(--line);border-radius:999px;padding:8px 16px;
-    font-size:13px;color:var(--fg);background:#111113
-  }
-  .badge b{color:var(--accent);font-weight:500}
-
-  /* sections */
-  section{padding:72px 0;border-bottom:1px solid var(--line)}
-  h2{font-family:Georgia,"Songti SC",serif;font-size:clamp(22px,2.6vw,30px);font-weight:400;margin-bottom:10px}
-  .lead{color:var(--dim);max-width:680px;margin-bottom:36px}
-
-  /* gallery */
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px}
-  .grid figure{overflow:hidden;background:#151517;aspect-ratio:3/2}
-  .grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease,filter .6s ease;filter:saturate(.95)}
-  .grid figure:hover img{transform:scale(1.03);filter:saturate(1.05)}
-
-  /* services */
-  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
-  .col h3{font-size:15px;letter-spacing:.05em;margin-bottom:8px}
-  .col p{color:var(--dim);font-size:14.5px}
-  .col .price{color:var(--accent);font-size:13px;margin-top:10px;letter-spacing:.03em}
-
-  /* contact */
-  footer{padding:64px 0 96px}
-  .contact{font-size:clamp(18px,2vw,24px);font-family:Georgia,serif}
-  .contact a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(201,162,74,.35)}
-  .meta{margin-top:26px;color:var(--dim);font-size:13px}
-  .note{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:#5f5c57;font-size:12px;max-width:720px}
 </style>
 </head>
 <body>
 
-<div class="wrap">
-  <header>
-    <div class="eyebrow">Dalian, China · Available for remote post-production</div>
-    <h1>Vuca Zhang</h1>
-    <p class="tagline">Documentary wedding photographer. Fearless Photographers award winner, ranked #154 worldwide in 2022 and #180 in 2023. Now taking on remote wedding and event post-production.</p>
+<nav>
+  <div class="brand">Vuca Zhang</div>
+  <ul>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
 
+<header class="hero">
+  <img src="img/award_01.jpg" alt="Wedding photograph by Vuca Zhang">
+  <div class="hero-inner">
+    <div class="kicker">Dalian, China · Documentary Wedding Photography</div>
+    <h1>Vuca&nbsp;Zhang</h1>
+    <p class="sub">Fearless Photographers award winner — ranked #154 worldwide in 2022, #180 in 2023. Weddings, events and remote post-production.</p>
+  </div>
+</header>
+
+<section id="awards">
+  <div class="wrap">
+    <div class="label">Recognition</div>
+    <h2>Awarded internationally</h2>
+    <p class="intro">Fearless Photographers and the Wedding Photojournalist Association are juried bodies — entries are judged by working photojournalists and picture editors, not by public vote.</p>
     <div class="awards">
-      <span class="badge"><b>Fearless Photographers</b> — 2 awards, 2023</span>
-      <span class="badge"><b>Fearless Photographers</b> — 2 awards, 2022</span>
-      <span class="badge"><b>WPJA Artistic Guild</b> — 2021</span>
-      <span class="badge"><b>WPJA Diamond Award</b> — engagement portraits</span>
-      <span class="badge"><b>Fearless</b> — Best Wedding Photography of China 2021</span>
+      <div class="award"><div class="n">#154</div><div class="t">Fearless Photographers<br>World ranking 2022</div></div>
+      <div class="award"><div class="n">#180</div><div class="t">Fearless Photographers<br>World ranking 2023</div></div>
+      <div class="award"><div class="n">4</div><div class="t">Fearless Awards<br>2022 &amp; 2023</div></div>
+      <div class="award"><div class="n">AG&nbsp;WPJA</div><div class="t">Artistic Guild Award<br>2021</div></div>
+      <div class="award"><div class="n">Diamond</div><div class="t">WPJA Diamond Award<br>Engagement portraits</div></div>
     </div>
-  </header>
+  </div>
+</section>
 
-  <section id="work">
-    <h2>Selected work</h2>
-    <p class="lead">Awarded images from Fearless Photographers and the Wedding Photojournalist Association.</p>
-    <div class="grid">
-      <figure><img src="img/award_01.jpg" alt=""></figure>
-      <figure><img src="img/award_02.jpg" alt=""></figure>
-      <figure><img src="img/award_03.jpg" alt=""></figure>
-      <figure><img src="img/award_04.jpg" alt=""></figure>
-      <figure><img src="img/award_05.jpg" alt=""></figure>
-      <figure><img src="img/award_06.jpg" alt=""></figure>
-      <figure><img src="img/award_07.jpg" alt=""></figure>
-      <figure><img src="img/award_08.jpg" alt=""></figure>
-      <figure><img src="img/award_09.jpg" alt=""></figure>
-      <figure><img src="img/award_10.jpg" alt=""></figure>
-      <figure><img src="img/award_11.jpg" alt=""></figure>
-      <figure><img src="img/award_12.jpg" alt=""></figure>
-    </div>
-  </section>
+<section id="work">
+  <div class="wrap">
+    <div class="label">Selected work</div>
+    <h2>The frame that carries the story</h2>
+    <p class="intro">Documentary first. No staged moments, no invented light.</p>
 
-  <section id="services">
-    <h2>Remote post-production</h2>
-    <p class="lead">I shoot and retouch documentary weddings myself — so I know what the frame was trying to say before I touch it.</p>
-    <div class="cols">
-      <div class="col">
-        <h3>Culling &amp; selection</h3>
-        <p>From thousands of frames down to the ones that carry the story. Delivery as a ranked shortlist, ready for your client review or album design.</p>
-        <div class="price">Priced per 1,000 frames</div>
-      </div>
-      <div class="col">
-        <h3>Wedding retouching</h3>
-        <p>Color, exposure, skin and cleanup — kept documentary. No plastic skin, no shifted colors, no invented details.</p>
-        <div class="price">Priced per image, batch discounts</div>
-      </div>
-      <div class="col">
-        <h3>Event &amp; sport retouching</h3>
-        <p>High-volume event and sports coverage: white balance across mixed light, batch crop and straighten, highlight recovery.</p>
-        <div class="price">Priced per batch</div>
+    <div class="cat">
+      <div class="cat-head"><h3>Documentary</h3><span>Fearless Awards</span></div>
+      <div class="row c2">
+        <figure><img src="img/award_01.jpg" alt=""></figure>
+        <figure><img src="img/award_02.jpg" alt=""></figure>
+        <figure><img src="img/award_03.jpg" alt=""></figure>
+        <figure><img src="img/award_04.jpg" alt=""></figure>
       </div>
     </div>
-  </section>
 
-  <footer>
-    <h2>Get in touch</h2>
-    <p class="contact">Available for a paid test batch — <a href="mailto:20068850@qq.com">20068850@qq.com</a></p>
-    <p class="meta">Based in Dalian, China · Working remotely with clients worldwide · 2019: product photography outsourcing for a French imaging platform</p>
-    <p class="note">
-      Awards are historical records published by Fearless Photographers and the Wedding Photojournalist Association.
-      All images on this page are the photographer's own award-winning work.
-    </p>
-  </footer>
-</div>
+    <div class="cat">
+      <div class="cat-head"><h3>Artistic</h3><span>AG WPJA 2021</span></div>
+      <div class="row c2">
+        <figure><img src="img/award_05.jpg" alt=""></figure>
+        <figure><img src="img/award_06.jpg" alt=""></figure>
+      </div>
+    </div>
+
+    <div class="cat">
+      <div class="cat-head"><h3>Engagement</h3><span>WPJA Diamond Award</span></div>
+      <div class="row c3">
+        <figure><img src="img/award_07.jpg" alt=""></figure>
+        <figure><img src="img/award_08.jpg" alt=""></figure>
+        <figure><img src="img/award_09.jpg" alt=""></figure>
+        <figure><img src="img/award_10.jpg" alt=""></figure>
+        <figure><img src="img/award_11.jpg" alt=""></figure>
+        <figure><img src="img/award_12.jpg" alt=""></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="about">
+      <div>
+        <div class="label">About</div>
+        <h2>Photographer, Dalian</h2>
+        <p>I photograph weddings the way they actually happen — <strong>crowded, badly lit, and unrepeatable</strong>. The work that earned Fearless and WPJA awards was never set up; it was found and waited for.</p>
+        <p>Before weddings became the centre of my work, I spent years shooting <strong>sports events, competitions and commercial product photography</strong>. In 2019 I did product photography outsourcing for a French imaging platform — that is where I learned to work to someone else's brief and deadline.</p>
+        <p>Today I shoot, retouch and grade everything myself. That is also what I now offer remotely: <strong>wedding and event post-production</strong> for photographers and studios who need the story kept intact.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="k">Based</div><div class="v">Dalian, Liaoning, China</div></div>
+        <div class="fact"><div class="k">Specialties</div><div class="v">Documentary weddings · Events · Sport · Commercial product</div></div>
+        <div class="fact"><div class="k">Awards</div><div class="v">Fearless Photographers 2022 &amp; 2023 · AG WPJA 2021 · WPJA Diamond</div></div>
+        <div class="fact"><div class="k">Remote services</div><div class="v">Culling · Retouching · Colour grading · Batch event work</div></div>
+        <div class="fact"><div class="k">Contact</div><div class="v">20068850@qq.com</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="label">Remote post-production</div>
+    <h2>For photographers and studios</h2>
+    <p class="intro">I work to your brief. Paid test batch first — you judge the result before committing to volume.</p>
+    <div class="svc">
+      <div><h3>Culling &amp; selection</h3><p>Thousands of frames in, a ranked shortlist out — sequenced, duplicates removed, keepers flagged for album or client review.</p><div class="p">Priced per 1,000 frames</div></div>
+      <div><h3>Wedding retouching</h3><p>Exposure, colour, skin and cleanup — documentary discipline: no plastic skin, no colour shifts, no invented detail.</p><div class="p">Priced per image · batch discount</div></div>
+      <div><h3>Event &amp; sport batches</h3><p>Mixed-light white balance, batch crop and straighten, highlight recovery — built for speed on volume work.</p><div class="p">Priced per batch</div></div>
+      <div><h3>AI-assisted commercial</h3><p>Product and lifestyle imagery generated around your existing photos — shape, colour and packaging preserved.</p><div class="p">Priced per image</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="label">Enquiries</div>
+  <div class="big">Send a small batch.<br>See the result before you commit.</div>
+  <p><a href="mailto:20068850@qq.com">20068850@qq.com</a></p>
+  <p class="fine">Awards are historical records published by Fearless Photographers and the Wedding Photojournalist Association. All images shown are the photographer's own award-winning work. Available for remote work worldwide · GMT+8.</p>
+</section>
+
+<footer>
+  <div>© Vuca Zhang · Dalian, China</div>
+  <div>Documentary wedding photography &amp; remote post-production</div>
+</footer>
 
 </body>
 </html>
