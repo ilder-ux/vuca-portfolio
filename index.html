@@ -24,7 +24,10 @@
   .num{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:12px;letter-spacing:.2em;color:var(--muted-ink)}
 
   nav{position:fixed;inset:0 0 auto;z-index:60;display:flex;align-items:center;justify-content:space-between;
-       padding:20px clamp(20px,4vw,56px);mix-blend-mode:difference}
+       padding:20px clamp(20px,4vw,56px);
+       background:rgba(11,11,12,.72);backdrop-filter:saturate(140%) blur(14px);
+       -webkit-backdrop-filter:saturate(140%) blur(14px);
+       border-bottom:1px solid rgba(255,255,255,.08)}
   nav .b{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:14px;letter-spacing:.3em;text-transform:uppercase;color:#fff}
   nav .b small{display:block;font-family:-apple-system,"PingFang SC",sans-serif;font-size:10px;letter-spacing:.34em;color:#fff;opacity:.7;margin-top:4px}
   nav ul{display:flex;gap:clamp(16px,2.4vw,34px);list-style:none}
@@ -135,7 +138,7 @@
 
 <section id="work">
   <div class="wrap">
-    <div class="sec-head"><h2 class="serif">Selected work</h2><span class="num">02 — uncropped</span></div>
+    <div class="sec-head"><h2 class="serif">作品</h2><span class="num">02 · 未裁切</span></div>
     <div class="grid">
       <figure style="aspect-ratio:1200/800"><img src="img/fearless/f1.jpg" alt="Fearless Award · Collection 77 · 2023" loading="lazy"><figcaption>Fearless Award · Collection 77 · 2023</figcaption></figure>
       <figure style="aspect-ratio:1200/800"><img src="img/fearless/f2.jpg" alt="Fearless Award · Collection 74 · 2023" loading="lazy"><figcaption>Fearless Award · Collection 74 · 2023</figcaption></figure>
